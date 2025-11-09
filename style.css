@@ -1,0 +1,93 @@
+body{
+    background-color: rgb(4, 50, 35);
+    overflow:scroll;
+}
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: white;
+}
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: white;
+    
+}
+
+.menu{
+    float: right; 
+    margin-right: 100px;
+    
+}
+ul li{
+    text-decoration: none;
+    display: inline-block;
+    margin: 15px;
+    font-weight: bold;
+    color: white;
+}
+ul li:hover{
+    cursor: pointer;
+    background-color: white;
+    border-radius: 25px;
+    font-weight: bold;
+    color: black;
+}
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-left: 100px;
+    cursor: pointer;
+
+}
+.school{
+    display: inline-block;
+    border-radius: 25px;
+    border: 2px solid black;
+    border-color: white;
+     color: rgb(18, 149, 105);
+    width: 200px;
+    height: 100px;
+    margin: 95px;
+    margin-bottom: 5px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    margin-top: 25px;
+    text-align: center;
+    background-color: white;
+}
+.school:hover{
+    background-color: rgb(18, 149, 105);
+    color: white;
+    cursor: pointer;
+    border:none
+     
+}
+.workExp{
+    border: 2px solid black;
+    margin-top: 25px;
+     color: rgb(18, 149, 105);
+    background-color: white;
+    height: 100px;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    width: 1000px;
+    margin-left: 100px;
+    align-content: center;
+    align-content: center;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+
+}
+.workExp:hover{
+    background-color: rgb(18, 149, 105);
+    cursor: pointer;
+    color:white;
+}
+.header{
+    /* background-color: rgb(249, 231, 231); */
+    color: rgb(18, 149, 105);
+    margin-top: 0px;
+}
